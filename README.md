@@ -8,12 +8,10 @@ The target is [Dolibarr](https://www.dolibarr.org/), a real open-source ERP runn
 
 ```mermaid
 flowchart LR
-    G([Goal]) --> D[Discovery<br/>LLM drives the browser]
-    D -- trace --> C[Compiler]
-    C -- draft --> R{Review<br/>second person signs the hash}
+    D[Discovery<br/>LLM drives the browser] -- trace --> C[Compiler]
+    C -- draft --> R[Review<br/>second person signs]
     R -- approved --> X[Replay<br/>no model]
-    X --> O([Typed result])
-    X <-. stuck or CAPTCHA .-> H[Human takes over<br/>the same browser]
+    X -.-> H[Human takeover<br/>if stuck]
 ```
 
 ## One model run becomes a replayable program
