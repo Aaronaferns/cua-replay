@@ -17,7 +17,7 @@ repeats it. Most of the code exists so that the repeat reports what really happe
 
 ## Pass 1: orientation (15 min)
 
-1. `README.md`: what it is and how to run it.
+1. `README.md`: what it is. `docs/usage.md`: how to run it.
 2. `REPORT.md` §1 Architecture and §3's taxonomy table. Skim the rest; you will come back to it.
 3. `docs/repo-map.md`: read the diagram at the top, then skim the headings. Don't read every row.
 

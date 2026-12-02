@@ -25,7 +25,8 @@ inputs ──► src/cua/replay (no model) ──► RunResult + run bundle (run
 
 | Path | What it is |
 |---|---|
-| `README.md` | Prerequisites, setup, what runs without Docker or an API key, demo commands |
+| `README.md` | Overview: what it does, results, where to look |
+| `docs/usage.md` | Prerequisites, setup, what runs without Docker or an API key, demo commands |
 | `REPORT.md` | The submission report: architecture, schema, error handling, handoff, safety, cuts |
 | `pyproject.toml` | Package metadata, the five runtime dependencies, the `cua` entry point, pytest markers |
 | `uv.lock` | Exact dependency versions for `uv sync` |
