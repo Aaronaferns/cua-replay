@@ -41,6 +41,6 @@ def test_committed_evidence_is_clean():
 
 def test_readme_commands_name_real_subcommands():
     subs = set(build_parser()._subparsers._group_actions[0].choices)
-    text = "".join((ROOT / f).read_text(encoding="utf-8") for f in ("README.md", "evidence/README.md"))
+    text = "".join((ROOT / f).read_text(encoding="utf-8") for f in ("README.md", "docs/usage.md", "evidence/README.md"))
     cmds = set(re.findall(r"uv run cua ([a-z-]+)", text))
     assert cmds and cmds <= subs
